@@ -28,7 +28,7 @@ test("GET / returns a welcome message", async () => {
 
   const data = await response.json();
 
-  assert.equal(data.message, "Welcome to AZ Slot Booking");
+  assert.equal(data.message, "Welcome to AZ Winter Hackathon");
 });
 
 test("GET /health returns server health", async () => {
